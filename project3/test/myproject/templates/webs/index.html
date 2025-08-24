@@ -1,0 +1,32 @@
+
+{%load static%}
+<link rel="stylesheet" href="{%static 'css/style.css'%}">
+    <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Simple Page</title>
+   
+</head>
+<body>
+    <div class="container">
+        <h1>My Portfolio</h1>
+        <p>Welcome to my personal website. I'm a web developer passionate about creating amazing experiences.</p>
+        
+        <div class="user-info">
+            <h2>About Me</h2>
+            <p>Name: {{name|upper}}</p>
+            <p>Age: {{age}} years old</p>
+            <p>Location: Tanta, Egypt</p>
+            <p>Skills: Django, Python, HTML, CSS</p>
+        </div>
+        
+        <div class="contact">
+            <h3>Get In Touch</h3>
+            <button onclick="alert('Thanks for your interest!')">Contact Me</button>
+            <button onclick="alert('Check out my projects!')">View Projects</button>
+        </div>
+    </div>
+</body>
+</html>
